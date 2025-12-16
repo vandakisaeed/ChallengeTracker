@@ -1,0 +1,252 @@
+2025-12-12 01:19:15.545 +01:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - null null
+2025-12-12 01:19:15.545 +01:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - null null
+2025-12-12 01:19:15.608 +01:00 [INF] CORS policy execution successful.
+2025-12-12 01:19:15.608 +01:00 [INF] CORS policy execution successful.
+2025-12-12 01:19:15.608 +01:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - 204 null null 65.867ms
+2025-12-12 01:19:15.608 +01:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - 204 null null 65.8659ms
+2025-12-12 01:19:15.609 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5031/challenges?status=open - application/json null
+2025-12-12 01:19:15.609 +01:00 [INF] CORS policy execution successful.
+2025-12-12 01:19:15.618 +01:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '11.12.2025 15:55:37', Current time (UTC): '12.12.2025 00:19:15'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-12-12 01:19:15.625 +01:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '11.12.2025 15:55:37', Current time (UTC): '12.12.2025 00:19:15'.
+2025-12-12 01:19:15.626 +01:00 [INF] Incoming GET /challenges - Authenticated: false
+2025-12-12 01:19:15.629 +01:00 [INF] Executing endpoint 'HTTP: GET /challenges/'
+2025-12-12 01:19:15.660 +01:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."Id", "c"."CreatedAt", "c"."Description", "c"."EndDate", "c"."OwnerId", "c"."StartDate", "c"."Status", "c"."Title", "c"."Visibility"
+FROM "Challenges" AS "c"
+WHERE "c"."Status" = 0
+2025-12-12 01:19:15.665 +01:00 [INF] Setting HTTP status code 200.
+2025-12-12 01:19:15.667 +01:00 [INF] Writing value of type 'List`1' as Json.
+2025-12-12 01:19:15.668 +01:00 [INF] Executed endpoint 'HTTP: GET /challenges/'
+2025-12-12 01:19:15.668 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5031/challenges?status=open - 200 null application/json; charset=utf-8 59.1912ms
+2025-12-12 01:19:15.668 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5031/challenges?status=open - application/json null
+2025-12-12 01:19:15.669 +01:00 [INF] CORS policy execution successful.
+2025-12-12 01:19:15.669 +01:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '11.12.2025 15:55:37', Current time (UTC): '12.12.2025 00:19:15'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-12-12 01:19:15.670 +01:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '11.12.2025 15:55:37', Current time (UTC): '12.12.2025 00:19:15'.
+2025-12-12 01:19:15.670 +01:00 [INF] Incoming GET /challenges - Authenticated: false
+2025-12-12 01:19:15.670 +01:00 [INF] Executing endpoint 'HTTP: GET /challenges/'
+2025-12-12 01:19:15.672 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."Id", "c"."CreatedAt", "c"."Description", "c"."EndDate", "c"."OwnerId", "c"."StartDate", "c"."Status", "c"."Title", "c"."Visibility"
+FROM "Challenges" AS "c"
+WHERE "c"."Status" = 0
+2025-12-12 01:19:15.672 +01:00 [INF] Setting HTTP status code 200.
+2025-12-12 01:19:15.672 +01:00 [INF] Writing value of type 'List`1' as Json.
+2025-12-12 01:19:15.672 +01:00 [INF] Executed endpoint 'HTTP: GET /challenges/'
+2025-12-12 01:19:15.672 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5031/challenges?status=open - 200 null application/json; charset=utf-8 3.7599ms
+2025-12-12 09:08:38.587 +01:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - null null
+2025-12-12 09:08:38.587 +01:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - null null
+2025-12-12 09:08:38.608 +01:00 [INF] CORS policy execution successful.
+2025-12-12 09:08:38.608 +01:00 [INF] CORS policy execution successful.
+2025-12-12 09:08:38.609 +01:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - 204 null null 21.974ms
+2025-12-12 09:08:38.609 +01:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - 204 null null 21.9571ms
+2025-12-12 09:08:38.609 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5031/challenges?status=open - application/json null
+2025-12-12 09:08:38.610 +01:00 [INF] CORS policy execution successful.
+2025-12-12 09:08:38.615 +01:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '11.12.2025 15:55:37', Current time (UTC): '12.12.2025 08:08:38'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-12-12 09:08:38.618 +01:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '11.12.2025 15:55:37', Current time (UTC): '12.12.2025 08:08:38'.
+2025-12-12 09:08:38.619 +01:00 [INF] Incoming GET /challenges - Authenticated: false
+2025-12-12 09:08:38.620 +01:00 [INF] Executing endpoint 'HTTP: GET /challenges/'
+2025-12-12 09:08:38.640 +01:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."Id", "c"."CreatedAt", "c"."Description", "c"."EndDate", "c"."OwnerId", "c"."StartDate", "c"."Status", "c"."Title", "c"."Visibility"
+FROM "Challenges" AS "c"
+WHERE "c"."Status" = 0
+2025-12-12 09:08:38.644 +01:00 [INF] Setting HTTP status code 200.
+2025-12-12 09:08:38.644 +01:00 [INF] Writing value of type 'List`1' as Json.
+2025-12-12 09:08:38.645 +01:00 [INF] Executed endpoint 'HTTP: GET /challenges/'
+2025-12-12 09:08:38.645 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5031/challenges?status=open - application/json null
+2025-12-12 09:08:38.646 +01:00 [INF] CORS policy execution successful.
+2025-12-12 09:08:38.646 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5031/challenges?status=open - 200 null application/json; charset=utf-8 36.7576ms
+2025-12-12 09:08:38.647 +01:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '11.12.2025 15:55:37', Current time (UTC): '12.12.2025 08:08:38'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-12-12 09:08:38.647 +01:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '11.12.2025 15:55:37', Current time (UTC): '12.12.2025 08:08:38'.
+2025-12-12 09:08:38.647 +01:00 [INF] Incoming GET /challenges - Authenticated: false
+2025-12-12 09:08:38.647 +01:00 [INF] Executing endpoint 'HTTP: GET /challenges/'
+2025-12-12 09:08:38.648 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."Id", "c"."CreatedAt", "c"."Description", "c"."EndDate", "c"."OwnerId", "c"."StartDate", "c"."Status", "c"."Title", "c"."Visibility"
+FROM "Challenges" AS "c"
+WHERE "c"."Status" = 0
+2025-12-12 09:08:38.649 +01:00 [INF] Setting HTTP status code 200.
+2025-12-12 09:08:38.649 +01:00 [INF] Writing value of type 'List`1' as Json.
+2025-12-12 09:08:38.649 +01:00 [INF] Executed endpoint 'HTTP: GET /challenges/'
+2025-12-12 09:08:38.649 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5031/challenges?status=open - 200 null application/json; charset=utf-8 3.5872ms
+2025-12-12 09:45:48.585 +01:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - null null
+2025-12-12 09:45:48.585 +01:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - null null
+2025-12-12 09:45:48.591 +01:00 [INF] CORS policy execution successful.
+2025-12-12 09:45:48.591 +01:00 [INF] CORS policy execution successful.
+2025-12-12 09:45:48.596 +01:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - 204 null null 7.9607ms
+2025-12-12 09:45:48.601 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5031/challenges?status=open - application/json null
+2025-12-12 09:45:48.601 +01:00 [INF] CORS policy execution successful.
+2025-12-12 09:45:48.598 +01:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - 204 null null 7.5395ms
+2025-12-12 09:45:48.620 +01:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '11.12.2025 15:55:37', Current time (UTC): '12.12.2025 08:45:48'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-12-12 09:45:48.636 +01:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '11.12.2025 15:55:37', Current time (UTC): '12.12.2025 08:45:48'.
+2025-12-12 09:45:48.638 +01:00 [INF] Incoming GET /challenges - Authenticated: false
+2025-12-12 09:45:48.641 +01:00 [INF] Executing endpoint 'HTTP: GET /challenges/'
+2025-12-12 09:45:48.689 +01:00 [INF] Executed DbCommand (19ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."Id", "c"."CreatedAt", "c"."Description", "c"."EndDate", "c"."OwnerId", "c"."StartDate", "c"."Status", "c"."Title", "c"."Visibility"
+FROM "Challenges" AS "c"
+WHERE "c"."Status" = 0
+2025-12-12 09:45:48.696 +01:00 [INF] Setting HTTP status code 200.
+2025-12-12 09:45:48.697 +01:00 [INF] Writing value of type 'List`1' as Json.
+2025-12-12 09:45:48.700 +01:00 [INF] Executed endpoint 'HTTP: GET /challenges/'
+2025-12-12 09:45:48.700 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5031/challenges?status=open - 200 null application/json; charset=utf-8 99.7537ms
+2025-12-12 09:45:48.702 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5031/challenges?status=open - application/json null
+2025-12-12 09:45:48.703 +01:00 [INF] CORS policy execution successful.
+2025-12-12 09:45:48.704 +01:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '11.12.2025 15:55:37', Current time (UTC): '12.12.2025 08:45:48'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-12-12 09:45:48.705 +01:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '11.12.2025 15:55:37', Current time (UTC): '12.12.2025 08:45:48'.
+2025-12-12 09:45:48.705 +01:00 [INF] Incoming GET /challenges - Authenticated: false
+2025-12-12 09:45:48.706 +01:00 [INF] Executing endpoint 'HTTP: GET /challenges/'
+2025-12-12 09:45:48.710 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."Id", "c"."CreatedAt", "c"."Description", "c"."EndDate", "c"."OwnerId", "c"."StartDate", "c"."Status", "c"."Title", "c"."Visibility"
+FROM "Challenges" AS "c"
+WHERE "c"."Status" = 0
+2025-12-12 09:45:48.710 +01:00 [INF] Setting HTTP status code 200.
+2025-12-12 09:45:48.711 +01:00 [INF] Writing value of type 'List`1' as Json.
+2025-12-12 09:45:48.712 +01:00 [INF] Executed endpoint 'HTTP: GET /challenges/'
+2025-12-12 09:45:48.712 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5031/challenges?status=open - 200 null application/json; charset=utf-8 9.7806ms
+2025-12-12 16:38:56.797 +01:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - null null
+2025-12-12 16:38:56.798 +01:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - null null
+2025-12-12 16:38:56.806 +01:00 [INF] CORS policy execution successful.
+2025-12-12 16:38:56.807 +01:00 [INF] CORS policy execution successful.
+2025-12-12 16:38:56.809 +01:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - 204 null null 11.8078ms
+2025-12-12 16:38:56.810 +01:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - 204 null null 12.8922ms
+2025-12-12 16:38:56.841 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5031/challenges?status=open - application/json null
+2025-12-12 16:38:56.842 +01:00 [INF] CORS policy execution successful.
+2025-12-12 16:38:56.860 +01:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '11.12.2025 15:55:37', Current time (UTC): '12.12.2025 15:38:56'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-12-12 16:38:56.893 +01:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '11.12.2025 15:55:37', Current time (UTC): '12.12.2025 15:38:56'.
+2025-12-12 16:38:56.894 +01:00 [INF] Incoming GET /challenges - Authenticated: false
+2025-12-12 16:38:56.912 +01:00 [INF] Executing endpoint 'HTTP: GET /challenges/'
+2025-12-12 16:38:57.215 +01:00 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."Id", "c"."CreatedAt", "c"."Description", "c"."EndDate", "c"."OwnerId", "c"."StartDate", "c"."Status", "c"."Title", "c"."Visibility"
+FROM "Challenges" AS "c"
+WHERE "c"."Status" = 0
+2025-12-12 16:38:57.224 +01:00 [INF] Setting HTTP status code 200.
+2025-12-12 16:38:57.224 +01:00 [INF] Writing value of type 'List`1' as Json.
+2025-12-12 16:38:57.232 +01:00 [INF] Executed endpoint 'HTTP: GET /challenges/'
+2025-12-12 16:38:57.234 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5031/challenges?status=open - 200 null application/json; charset=utf-8 393.2124ms
+2025-12-12 16:38:57.235 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5031/challenges?status=open - application/json null
+2025-12-12 16:38:57.235 +01:00 [INF] CORS policy execution successful.
+2025-12-12 16:38:57.236 +01:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '11.12.2025 15:55:37', Current time (UTC): '12.12.2025 15:38:57'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-12-12 16:38:57.238 +01:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '11.12.2025 15:55:37', Current time (UTC): '12.12.2025 15:38:57'.
+2025-12-12 16:38:57.238 +01:00 [INF] Incoming GET /challenges - Authenticated: false
+2025-12-12 16:38:57.239 +01:00 [INF] Executing endpoint 'HTTP: GET /challenges/'
+2025-12-12 16:38:57.247 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."Id", "c"."CreatedAt", "c"."Description", "c"."EndDate", "c"."OwnerId", "c"."StartDate", "c"."Status", "c"."Title", "c"."Visibility"
+FROM "Challenges" AS "c"
+WHERE "c"."Status" = 0
+2025-12-12 16:38:57.249 +01:00 [INF] Setting HTTP status code 200.
+2025-12-12 16:38:57.249 +01:00 [INF] Writing value of type 'List`1' as Json.
+2025-12-12 16:38:57.250 +01:00 [INF] Executed endpoint 'HTTP: GET /challenges/'
+2025-12-12 16:38:57.254 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5031/challenges?status=open - 200 null application/json; charset=utf-8 18.8713ms
+2025-12-12 18:35:15.256 +01:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - null null
+2025-12-12 18:35:15.256 +01:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - null null
+2025-12-12 18:35:15.262 +01:00 [INF] CORS policy execution successful.
+2025-12-12 18:35:15.262 +01:00 [INF] CORS policy execution successful.
+2025-12-12 18:35:15.263 +01:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - 204 null null 6.9915ms
+2025-12-12 18:35:15.263 +01:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - 204 null null 6.9918ms
+2025-12-12 18:35:15.276 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5031/challenges?status=open - application/json null
+2025-12-12 18:35:15.276 +01:00 [INF] CORS policy execution successful.
+2025-12-12 18:35:15.289 +01:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '11.12.2025 15:55:37', Current time (UTC): '12.12.2025 17:35:15'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-12-12 18:35:15.295 +01:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '11.12.2025 15:55:37', Current time (UTC): '12.12.2025 17:35:15'.
+2025-12-12 18:35:15.296 +01:00 [INF] Incoming GET /challenges - Authenticated: false
+2025-12-12 18:35:15.297 +01:00 [INF] Executing endpoint 'HTTP: GET /challenges/'
+2025-12-12 18:35:15.335 +01:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."Id", "c"."CreatedAt", "c"."Description", "c"."EndDate", "c"."OwnerId", "c"."StartDate", "c"."Status", "c"."Title", "c"."Visibility"
+FROM "Challenges" AS "c"
+WHERE "c"."Status" = 0
+2025-12-12 18:35:15.337 +01:00 [INF] Setting HTTP status code 200.
+2025-12-12 18:35:15.337 +01:00 [INF] Writing value of type 'List`1' as Json.
+2025-12-12 18:35:15.337 +01:00 [INF] Executed endpoint 'HTTP: GET /challenges/'
+2025-12-12 18:35:15.337 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5031/challenges?status=open - 200 null application/json; charset=utf-8 61.0917ms
+2025-12-12 18:35:15.340 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5031/challenges?status=open - application/json null
+2025-12-12 18:35:15.341 +01:00 [INF] CORS policy execution successful.
+2025-12-12 18:35:15.341 +01:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '11.12.2025 15:55:37', Current time (UTC): '12.12.2025 17:35:15'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-12-12 18:35:15.341 +01:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '11.12.2025 15:55:37', Current time (UTC): '12.12.2025 17:35:15'.
+2025-12-12 18:35:15.341 +01:00 [INF] Incoming GET /challenges - Authenticated: false
+2025-12-12 18:35:15.342 +01:00 [INF] Executing endpoint 'HTTP: GET /challenges/'
+2025-12-12 18:35:15.342 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."Id", "c"."CreatedAt", "c"."Description", "c"."EndDate", "c"."OwnerId", "c"."StartDate", "c"."Status", "c"."Title", "c"."Visibility"
+FROM "Challenges" AS "c"
+WHERE "c"."Status" = 0
+2025-12-12 18:35:15.342 +01:00 [INF] Setting HTTP status code 200.
+2025-12-12 18:35:15.342 +01:00 [INF] Writing value of type 'List`1' as Json.
+2025-12-12 18:35:15.343 +01:00 [INF] Executed endpoint 'HTTP: GET /challenges/'
+2025-12-12 18:35:15.343 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5031/challenges?status=open - 200 null application/json; charset=utf-8 3.0595ms
+2025-12-12 22:57:10.582 +01:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - null null
+2025-12-12 22:57:10.582 +01:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - null null
+2025-12-12 22:57:10.586 +01:00 [INF] CORS policy execution successful.
+2025-12-12 22:57:10.586 +01:00 [INF] CORS policy execution successful.
+2025-12-12 22:57:10.587 +01:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - 204 null null 10.2774ms
+2025-12-12 22:57:10.587 +01:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - 204 null null 10.2764ms
+2025-12-12 22:57:10.588 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5031/challenges?status=open - application/json null
+2025-12-12 22:57:10.588 +01:00 [INF] CORS policy execution successful.
+2025-12-12 22:57:10.602 +01:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '11.12.2025 15:55:37', Current time (UTC): '12.12.2025 21:57:10'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-12-12 22:57:10.607 +01:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '11.12.2025 15:55:37', Current time (UTC): '12.12.2025 21:57:10'.
+2025-12-12 22:57:10.609 +01:00 [INF] Incoming GET /challenges - Authenticated: false
+2025-12-12 22:57:10.610 +01:00 [INF] Executing endpoint 'HTTP: GET /challenges/'
+2025-12-12 22:57:10.634 +01:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."Id", "c"."CreatedAt", "c"."Description", "c"."EndDate", "c"."OwnerId", "c"."StartDate", "c"."Status", "c"."Title", "c"."Visibility"
+FROM "Challenges" AS "c"
+WHERE "c"."Status" = 0
+2025-12-12 22:57:10.634 +01:00 [INF] Setting HTTP status code 200.
+2025-12-12 22:57:10.634 +01:00 [INF] Writing value of type 'List`1' as Json.
+2025-12-12 22:57:10.634 +01:00 [INF] Executed endpoint 'HTTP: GET /challenges/'
+2025-12-12 22:57:10.634 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5031/challenges?status=open - 200 null application/json; charset=utf-8 46.9641ms
+2025-12-12 22:57:10.635 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5031/challenges?status=open - application/json null
+2025-12-12 22:57:10.635 +01:00 [INF] CORS policy execution successful.
+2025-12-12 22:57:10.635 +01:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '11.12.2025 15:55:37', Current time (UTC): '12.12.2025 21:57:10'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-12-12 22:57:10.636 +01:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '11.12.2025 15:55:37', Current time (UTC): '12.12.2025 21:57:10'.
+2025-12-12 22:57:10.636 +01:00 [INF] Incoming GET /challenges - Authenticated: false
+2025-12-12 22:57:10.636 +01:00 [INF] Executing endpoint 'HTTP: GET /challenges/'
+2025-12-12 22:57:10.637 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."Id", "c"."CreatedAt", "c"."Description", "c"."EndDate", "c"."OwnerId", "c"."StartDate", "c"."Status", "c"."Title", "c"."Visibility"
+FROM "Challenges" AS "c"
+WHERE "c"."Status" = 0
+2025-12-12 22:57:10.637 +01:00 [INF] Setting HTTP status code 200.
+2025-12-12 22:57:10.637 +01:00 [INF] Writing value of type 'List`1' as Json.
+2025-12-12 22:57:10.637 +01:00 [INF] Executed endpoint 'HTTP: GET /challenges/'
+2025-12-12 22:57:10.637 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5031/challenges?status=open - 200 null application/json; charset=utf-8 2.1423ms

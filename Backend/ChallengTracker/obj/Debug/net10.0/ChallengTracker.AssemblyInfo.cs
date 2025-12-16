@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ChallengTracker")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+252f57d884cda516ce3a997d3b5cb37a0d925288")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d5fb07d761f57bfd289b1f5f604dbe79a1f71fa2")]
 [assembly: System.Reflection.AssemblyProductAttribute("ChallengTracker")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ChallengTracker")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

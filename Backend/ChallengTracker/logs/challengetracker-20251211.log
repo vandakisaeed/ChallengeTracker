@@ -1,0 +1,132 @@
+2025-12-11 10:51:13.780 +01:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - null null
+2025-12-11 10:51:13.780 +01:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - null null
+2025-12-11 10:51:13.851 +01:00 [INF] CORS policy execution successful.
+2025-12-11 10:51:13.851 +01:00 [INF] CORS policy execution successful.
+2025-12-11 10:51:13.853 +01:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - 204 null null 76.1989ms
+2025-12-11 10:51:13.853 +01:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - 204 null null 76.1989ms
+2025-12-11 10:51:16.712 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5031/challenges?status=open - application/json null
+2025-12-11 10:51:16.712 +01:00 [INF] CORS policy execution successful.
+2025-12-11 10:51:16.716 +01:00 [INF] Incoming GET /challenges - Authenticated: true
+2025-12-11 10:51:16.716 +01:00 [INF] Executing endpoint 'HTTP: GET /challenges/'
+2025-12-11 10:51:16.733 +01:00 [INF] Executed DbCommand (1ms) [Parameters=[@__vid_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."Id", "c"."CreatedAt", "c"."Description", "c"."EndDate", "c"."OwnerId", "c"."StartDate", "c"."Status", "c"."Title", "c"."Visibility"
+FROM "Challenges" AS "c"
+WHERE ("c"."OwnerId" = @__vid_0 OR "c"."Visibility" = 0) AND "c"."Status" = 0
+2025-12-11 10:51:16.735 +01:00 [INF] Setting HTTP status code 200.
+2025-12-11 10:51:16.735 +01:00 [INF] Writing value of type 'List`1' as Json.
+2025-12-11 10:51:16.736 +01:00 [INF] Executed endpoint 'HTTP: GET /challenges/'
+2025-12-11 10:51:16.736 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5031/challenges?status=open - 200 null application/json; charset=utf-8 23.9725ms
+2025-12-11 10:51:16.736 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5031/challenges?status=open - application/json null
+2025-12-11 10:51:16.736 +01:00 [INF] CORS policy execution successful.
+2025-12-11 10:51:16.736 +01:00 [INF] Incoming GET /challenges - Authenticated: true
+2025-12-11 10:51:16.736 +01:00 [INF] Executing endpoint 'HTTP: GET /challenges/'
+2025-12-11 10:51:16.737 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__vid_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."Id", "c"."CreatedAt", "c"."Description", "c"."EndDate", "c"."OwnerId", "c"."StartDate", "c"."Status", "c"."Title", "c"."Visibility"
+FROM "Challenges" AS "c"
+WHERE ("c"."OwnerId" = @__vid_0 OR "c"."Visibility" = 0) AND "c"."Status" = 0
+2025-12-11 10:51:16.737 +01:00 [INF] Setting HTTP status code 200.
+2025-12-11 10:51:16.737 +01:00 [INF] Writing value of type 'List`1' as Json.
+2025-12-11 10:51:16.737 +01:00 [INF] Executed endpoint 'HTTP: GET /challenges/'
+2025-12-11 10:51:16.737 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5031/challenges?status=open - 200 null application/json; charset=utf-8 1.1465ms
+2025-12-11 10:51:17.629 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5031/challenges?status=open - application/json null
+2025-12-11 10:51:17.629 +01:00 [INF] CORS policy execution successful.
+2025-12-11 10:51:17.630 +01:00 [INF] Incoming GET /challenges - Authenticated: true
+2025-12-11 10:51:17.630 +01:00 [INF] Executing endpoint 'HTTP: GET /challenges/'
+2025-12-11 10:51:17.633 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__vid_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."Id", "c"."CreatedAt", "c"."Description", "c"."EndDate", "c"."OwnerId", "c"."StartDate", "c"."Status", "c"."Title", "c"."Visibility"
+FROM "Challenges" AS "c"
+WHERE ("c"."OwnerId" = @__vid_0 OR "c"."Visibility" = 0) AND "c"."Status" = 0
+2025-12-11 10:51:17.633 +01:00 [INF] Setting HTTP status code 200.
+2025-12-11 10:51:17.633 +01:00 [INF] Writing value of type 'List`1' as Json.
+2025-12-11 10:51:17.633 +01:00 [INF] Executed endpoint 'HTTP: GET /challenges/'
+2025-12-11 10:51:17.633 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5031/challenges?status=open - 200 null application/json; charset=utf-8 4.6737ms
+2025-12-11 10:51:17.634 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5031/challenges?status=open - application/json null
+2025-12-11 10:51:17.634 +01:00 [INF] CORS policy execution successful.
+2025-12-11 10:51:17.634 +01:00 [INF] Incoming GET /challenges - Authenticated: true
+2025-12-11 10:51:17.634 +01:00 [INF] Executing endpoint 'HTTP: GET /challenges/'
+2025-12-11 10:51:17.637 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__vid_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."Id", "c"."CreatedAt", "c"."Description", "c"."EndDate", "c"."OwnerId", "c"."StartDate", "c"."Status", "c"."Title", "c"."Visibility"
+FROM "Challenges" AS "c"
+WHERE ("c"."OwnerId" = @__vid_0 OR "c"."Visibility" = 0) AND "c"."Status" = 0
+2025-12-11 10:51:17.638 +01:00 [INF] Setting HTTP status code 200.
+2025-12-11 10:51:17.638 +01:00 [INF] Writing value of type 'List`1' as Json.
+2025-12-11 10:51:17.638 +01:00 [INF] Executed endpoint 'HTTP: GET /challenges/'
+2025-12-11 10:51:17.638 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5031/challenges?status=open - 200 null application/json; charset=utf-8 4.4632ms
+2025-12-11 14:57:45.285 +01:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - null null
+2025-12-11 14:57:45.285 +01:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - null null
+2025-12-11 14:57:45.287 +01:00 [INF] CORS policy execution successful.
+2025-12-11 14:57:45.287 +01:00 [INF] CORS policy execution successful.
+2025-12-11 14:57:45.288 +01:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - 204 null null 2.4368ms
+2025-12-11 14:57:45.288 +01:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - 204 null null 2.4375ms
+2025-12-11 15:28:25.849 +01:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - null null
+2025-12-11 15:28:25.849 +01:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - null null
+2025-12-11 15:28:25.850 +01:00 [INF] CORS policy execution successful.
+2025-12-11 15:28:25.850 +01:00 [INF] CORS policy execution successful.
+2025-12-11 15:28:25.850 +01:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - 204 null null 1.5741ms
+2025-12-11 15:28:25.850 +01:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - 204 null null 1.5892ms
+2025-12-11 15:28:25.852 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5031/challenges?status=open - application/json null
+2025-12-11 15:28:25.852 +01:00 [INF] CORS policy execution successful.
+2025-12-11 15:28:25.876 +01:00 [INF] Incoming GET /challenges - Authenticated: true
+2025-12-11 15:28:25.882 +01:00 [INF] Executing endpoint 'HTTP: GET /challenges/'
+2025-12-11 15:28:25.914 +01:00 [INF] Executed DbCommand (2ms) [Parameters=[@__vid_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."Id", "c"."CreatedAt", "c"."Description", "c"."EndDate", "c"."OwnerId", "c"."StartDate", "c"."Status", "c"."Title", "c"."Visibility"
+FROM "Challenges" AS "c"
+WHERE ("c"."OwnerId" = @__vid_0 OR "c"."Visibility" = 0) AND "c"."Status" = 0
+2025-12-11 15:28:25.916 +01:00 [INF] Setting HTTP status code 200.
+2025-12-11 15:28:25.917 +01:00 [INF] Writing value of type 'List`1' as Json.
+2025-12-11 15:28:25.921 +01:00 [INF] Executed endpoint 'HTTP: GET /challenges/'
+2025-12-11 15:28:25.921 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5031/challenges?status=open - application/json null
+2025-12-11 15:28:25.922 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5031/challenges?status=open - 200 null application/json; charset=utf-8 70.0546ms
+2025-12-11 15:28:25.922 +01:00 [INF] CORS policy execution successful.
+2025-12-11 15:28:25.922 +01:00 [INF] Incoming GET /challenges - Authenticated: true
+2025-12-11 15:28:25.923 +01:00 [INF] Executing endpoint 'HTTP: GET /challenges/'
+2025-12-11 15:28:25.925 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[@__vid_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."Id", "c"."CreatedAt", "c"."Description", "c"."EndDate", "c"."OwnerId", "c"."StartDate", "c"."Status", "c"."Title", "c"."Visibility"
+FROM "Challenges" AS "c"
+WHERE ("c"."OwnerId" = @__vid_0 OR "c"."Visibility" = 0) AND "c"."Status" = 0
+2025-12-11 15:28:25.925 +01:00 [INF] Setting HTTP status code 200.
+2025-12-11 15:28:25.925 +01:00 [INF] Writing value of type 'List`1' as Json.
+2025-12-11 15:28:25.925 +01:00 [INF] Executed endpoint 'HTTP: GET /challenges/'
+2025-12-11 15:28:25.925 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5031/challenges?status=open - 200 null application/json; charset=utf-8 4.4202ms
+2025-12-11 17:13:14.544 +01:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - null null
+2025-12-11 17:13:14.548 +01:00 [INF] CORS policy execution successful.
+2025-12-11 17:13:14.548 +01:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - 204 null null 4.2007ms
+2025-12-11 17:13:14.550 +01:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - null null
+2025-12-11 17:13:14.550 +01:00 [INF] CORS policy execution successful.
+2025-12-11 17:13:14.550 +01:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5031/challenges?status=open - 204 null null 0.4396ms
+2025-12-11 17:13:14.552 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5031/challenges?status=open - application/json null
+2025-12-11 17:13:14.553 +01:00 [INF] CORS policy execution successful.
+2025-12-11 17:13:14.578 +01:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '11.12.2025 15:55:37', Current time (UTC): '11.12.2025 16:13:14'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-12-11 17:13:14.626 +01:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '11.12.2025 15:55:37', Current time (UTC): '11.12.2025 16:13:14'.
+2025-12-11 17:13:14.626 +01:00 [INF] Incoming GET /challenges - Authenticated: false
+2025-12-11 17:13:14.627 +01:00 [INF] Executing endpoint 'HTTP: GET /challenges/'
+2025-12-11 17:13:14.672 +01:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."Id", "c"."CreatedAt", "c"."Description", "c"."EndDate", "c"."OwnerId", "c"."StartDate", "c"."Status", "c"."Title", "c"."Visibility"
+FROM "Challenges" AS "c"
+WHERE "c"."Status" = 0
+2025-12-11 17:13:14.672 +01:00 [INF] Setting HTTP status code 200.
+2025-12-11 17:13:14.672 +01:00 [INF] Writing value of type 'List`1' as Json.
+2025-12-11 17:13:14.672 +01:00 [INF] Executed endpoint 'HTTP: GET /challenges/'
+2025-12-11 17:13:14.672 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5031/challenges?status=open - 200 null application/json; charset=utf-8 119.7796ms
+2025-12-11 17:13:14.672 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5031/challenges?status=open - application/json null
+2025-12-11 17:13:14.673 +01:00 [INF] CORS policy execution successful.
+2025-12-11 17:13:14.673 +01:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '11.12.2025 15:55:37', Current time (UTC): '11.12.2025 16:13:14'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-12-11 17:13:14.673 +01:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '11.12.2025 15:55:37', Current time (UTC): '11.12.2025 16:13:14'.
+2025-12-11 17:13:14.673 +01:00 [INF] Incoming GET /challenges - Authenticated: false
+2025-12-11 17:13:14.673 +01:00 [INF] Executing endpoint 'HTTP: GET /challenges/'
+2025-12-11 17:13:14.674 +01:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."Id", "c"."CreatedAt", "c"."Description", "c"."EndDate", "c"."OwnerId", "c"."StartDate", "c"."Status", "c"."Title", "c"."Visibility"
+FROM "Challenges" AS "c"
+WHERE "c"."Status" = 0
+2025-12-11 17:13:14.674 +01:00 [INF] Setting HTTP status code 200.
+2025-12-11 17:13:14.674 +01:00 [INF] Writing value of type 'List`1' as Json.
+2025-12-11 17:13:14.674 +01:00 [INF] Executed endpoint 'HTTP: GET /challenges/'
+2025-12-11 17:13:14.674 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5031/challenges?status=open - 200 null application/json; charset=utf-8 1.4039ms
